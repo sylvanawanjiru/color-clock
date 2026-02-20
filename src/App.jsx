@@ -1,5 +1,5 @@
-import { format } from "date-fns";
 import { useEffect, useState } from "react";
+import { format } from "date-fns";
 import "./App.css";
 
 function App() {
@@ -15,10 +15,9 @@ function App() {
 
   return (
     <div className="container">
-      <h1 className="title">Color Clock</h1>
-
+      <h1>My Color Clock</h1>
       <p className="clock">
-        {format(time, "EEEE, dd MMMM yyyy HH:mm:ss")}
+        {format(time, "EEEE dd MMM yyyy HH:mm:ss")}
       </p>
     </div>
   );
